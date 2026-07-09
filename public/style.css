@@ -1,0 +1,30 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header button{
+    height:min-content;
+    background-color: rgb(207, 229, 249);
+    border: rgb(207, 229, 249) 1px solid;
+    border-radius: 6px;
+    padding: .8em;
+
+}
+.header button:hover{
+    color: rgb(70, 67, 67);
+    box-shadow:  0 4px 12px rgba(0, 0, 0, 0.08);;
+
+
+}
+.messageWrapper{
+    background-color: rgb(207, 229, 249);
+    margin: 2rem;
+    border: rgb(207, 229, 249) 1px solid;
+    border-radius: 8px;
+    box-shadow:  0 4px 12px rgba(0, 0, 0, 0.08);;
+    padding: 0px 1rem 0px ;
+}
+.message-container-header{
+    border-bottom: 1px dashed rgb(157, 157, 157);
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mini Message Board</title>
+</head>
+<body>
+    <div class="header">
+        <h1>Mini Message Board</h1>
+        <button id="newMessageButton" onclick="newMessage()">New Message</button>
+    </div>
+    <main>
+        <div class="message-board">
+            <% data.forEach(element => { %>
+            <div class="messageWrapper">   
+            <div class="message-container-header" style="display: flex; justify-content: start; align-items: center; gap: 0.3em;">   
+                <h2><%= element.user %></h2> 
+                <p><%=` on ${element.added.getMonth() + 1} / ${element.added.getDate()}` %></p>
+             </div> 
+             <p><%= element.text %></p>
+             </div> 
+            <% }) %>
+        </div>
+    </main>
+    <script>
+        function newMessage(){
+            window.location.href = '/new'
+        }
+    </script>
+</body>
+</html>
