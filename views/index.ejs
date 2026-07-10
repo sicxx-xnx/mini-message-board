@@ -18,6 +18,7 @@
             <div class="message-container-header" style="display: flex; justify-content: start; align-items: center; gap: 0.3em;">   
                 <h2><%= element.user %></h2> 
                 <p><%=` on ${element.added.getMonth() + 1} / ${element.added.getDate()}` %></p>
+                <a style="margin-left: auto;" href="/messages/<%= element.id %>">View Message Details</a>
              </div> 
              <p><%= element.text %></p>
              </div> 
